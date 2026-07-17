@@ -152,6 +152,7 @@ public class AddingAtHeadAndTail {
         System.out.println(ll.search(20));
 
         ll.insertVal(25, 2);
+        ll.insertVal(35,4);
         ll.diaplay();
 
         ll.delete(3);
